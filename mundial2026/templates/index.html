@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <p class="eyebrow">Canadá · México · Estados Unidos</p>
+    <h1>Fixture interactivo del Mundial FIFA 2026</h1>
+    <p>Resultados editables, tablas automáticas y llaves de eliminación en una aplicación Flask lista para usar.</p>
+    <div class="actions">
+      <a class="button primary" href="{{ url_for('fixture') }}">Ver fixture</a>
+      <a class="button" href="{{ url_for('tabla') }}">Ver tablas</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <span>{{ total_equipos }} equipos</span>
+    <span>{{ total_partidos }} partidos guardados</span>
+    <span>12 grupos</span>
+  </div>
+</section>
+{% endblock %}

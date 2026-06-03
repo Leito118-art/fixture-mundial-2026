@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <p class="eyebrow">Clasificación automática</p>
+  <h1>Tablas de posiciones</h1>
+</section>
+
+<section class="tables-grid">
+  {% for group, rows in tables.items() %}
+  <article class="table-card">
+    <h2>Grupo {{ group }}</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in rows %}
+        <tr class="{{ 'qualified' if loop.index <= 2 else 'third' if loop.index == 3 else '' }}">
+          <td><span class="team-cell"><img src="{{ row.equipo.bandera }}" alt=""> {{ row.equipo.nombre }}</span></td>
+          <td>{{ row.pj }}</td><td>{{ row.pg }}</td><td>{{ row.pe }}</td><td>{{ row.pp }}</td>
+          <td>{{ row.gf }}</td><td>{{ row.gc }}</td><td>{{ row.dg }}</td><td><strong>{{ row.pts }}</strong></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

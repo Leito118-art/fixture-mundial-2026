@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <p class="eyebrow">Fase de grupos</p>
+  <h1>Fixture completo</h1>
+</section>
+
+<div class="tabs">
+  <button class="tab active" data-filter="all">Todos</button>
+  {% for group in groups %}
+  <button class="tab" data-filter="{{ group }}">Grupo {{ group }}</button>
+  {% endfor %}
+</div>
+
+<section class="match-grid">
+  {% for match in matches %}
+  <article class="match-card" data-group="{{ match.grupo }}">
+    <div class="media">
+      <img src="{{ match.estadio_data.foto_estadio }}" alt="{{ match.estadio_data.nombre_completo }}">
+      <img src="{{ match.estadio_data.foto_ciudad }}" alt="{{ match.estadio_data.ciudad }}">
+    </div>
+    <div class="match-meta">
+      <span>Grupo {{ match.grupo }}</span>
+      <span>{{ match.fecha }} · {{ match.hora_arg }} ARG</span>
+    </div>
+    <div class="teams">
+      <div>
+        <img src="{{ match.local_data.bandera }}" alt="">
+        <strong>{{ match.local_data.nombre }}</strong>
+      </div>
+      <span>vs</span>
+      <div>
+        <img src="{{ match.visitante_data.bandera }}" alt="">
+        <strong>{{ match.visitante_data.nombre }}</strong>
+      </div>
+    </div>
+    <form class="score-form" data-match-id="{{ match.id }}">
+      <input type="number" min="0" name="goles_local" value="{{ '' if match.goles_local is none else match.goles_local }}" aria-label="Goles local">
+      <span>-</span>
+      <input type="number" min="0" name="goles_visitante" value="{{ '' if match.goles_visitante is none else match.goles_visitante }}" aria-label="Goles visitante">
+      <button type="submit">Guardar</button>
+      <small class="status"></small>
+    </form>
+    <footer>
+      <strong>{{ match.estadio_data.nombre_completo }}</strong>
+      <span>{{ match.estadio_data.ciudad }}, {{ match.estadio_data.pais }} · {{ "{:,}".format(match.estadio_data.capacidad).replace(",", ".") }} espectadores</span>
+    </footer>
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}

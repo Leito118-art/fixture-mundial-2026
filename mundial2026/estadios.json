@@ -1,0 +1,162 @@
+[
+  {
+    "id": "MEXCITY",
+    "nombre_fifa": "Mexico City Stadium",
+    "nombre_completo": "Estadio Azteca",
+    "ciudad": "Ciudad de México",
+    "pais": "México",
+    "capacidad": 87523,
+    "foto_estadio": "/static/img/azteca.jpg",
+    "foto_ciudad": "/static/img/ciudaddemexico.jpg"
+  },
+  {
+    "id": "GDL",
+    "nombre_fifa": "Estadio Guadalajara",
+    "nombre_completo": "Estadio Akron",
+    "ciudad": "Guadalajara",
+    "pais": "México",
+    "capacidad": 48071,
+    "foto_estadio": "/static/img/akron.jpg",
+    "foto_ciudad": "/static/img/guadalajara.jpg"
+  },
+  {
+    "id": "MTY",
+    "nombre_fifa": "Estadio Monterrey",
+    "nombre_completo": "Estadio BBVA",
+    "ciudad": "Monterrey",
+    "pais": "México",
+    "capacidad": 53500,
+    "foto_estadio": "/static/img/bbva.jpg",
+    "foto_ciudad": "/static/img/monterrey.jpg"
+  },
+  {
+    "id": "TOR",
+    "nombre_fifa": "Toronto Stadium",
+    "nombre_completo": "BMO Field",
+    "ciudad": "Toronto",
+    "pais": "Canadá",
+    "capacidad": 45000,
+    "foto_estadio": "/static/img/bmo-field.jpg",
+    "foto_ciudad": "/static/img/toronto.jpg"
+  },
+  {
+    "id": "VAN",
+    "nombre_fifa": "BC Place Vancouver",
+    "nombre_completo": "BC Place",
+    "ciudad": "Vancouver",
+    "pais": "Canadá",
+    "capacidad": 54500,
+    "foto_estadio": "/static/img/bc-place.jpg",
+    "foto_ciudad": "/static/img/vancouver.jpg"
+  },
+  {
+    "id": "LA",
+    "nombre_fifa": "Los Angeles Stadium",
+    "nombre_completo": "SoFi Stadium",
+    "ciudad": "Los Ángeles",
+    "pais": "Estados Unidos",
+    "capacidad": 70240,
+    "foto_estadio": "/static/img/sofi.jpg",
+    "foto_ciudad": "/static/img/losangeles.jpg"
+  },
+  {
+    "id": "SFBAY",
+    "nombre_fifa": "San Francisco Bay Area Stadium",
+    "nombre_completo": "Levi's Stadium",
+    "ciudad": "Santa Clara",
+    "pais": "Estados Unidos",
+    "capacidad": 68500,
+    "foto_estadio": "/static/img/levis.jpg",
+    "foto_ciudad": "/static/img/santa-clara.jpg"
+  },
+  {
+    "id": "SEA",
+    "nombre_fifa": "Seattle Stadium",
+    "nombre_completo": "Lumen Field",
+    "ciudad": "Seattle",
+    "pais": "Estados Unidos",
+    "capacidad": 68740,
+    "foto_estadio": "/static/img/lumen.jpg",
+    "foto_ciudad": "/static/img/seattle.jpg"
+  },
+  {
+    "id": "BOS",
+    "nombre_fifa": "Boston Stadium",
+    "nombre_completo": "Gillette Stadium",
+    "ciudad": "Foxborough",
+    "pais": "Estados Unidos",
+    "capacidad": 65878,
+    "foto_estadio": "/static/img/gillette.jpg",
+    "foto_ciudad": "/static/img/boston.jpg"
+  },
+  {
+    "id": "NYNJ",
+    "nombre_fifa": "New York New Jersey Stadium",
+    "nombre_completo": "MetLife Stadium",
+    "ciudad": "East Rutherford",
+    "pais": "Estados Unidos",
+    "capacidad": 82500,
+    "foto_estadio": "/static/img/metlife.jpg",
+    "foto_ciudad": "/static/img/new-york.jpg"
+  },
+  {
+    "id": "PHI",
+    "nombre_fifa": "Philadelphia Stadium",
+    "nombre_completo": "Lincoln Financial Field",
+    "ciudad": "Filadelfia",
+    "pais": "Estados Unidos",
+    "capacidad": 69796,
+    "foto_estadio": "/static/img/lincoln.jpg",
+    "foto_ciudad": "/static/img/philadelphia.jpg"
+  },
+  {
+    "id": "HOU",
+    "nombre_fifa": "Houston Stadium",
+    "nombre_completo": "NRG Stadium",
+    "ciudad": "Houston",
+    "pais": "Estados Unidos",
+    "capacidad": 72220,
+    "foto_estadio": "/static/img/nrg.jpg",
+    "foto_ciudad": "/static/img/houston.jpg"
+  },
+  {
+    "id": "DAL",
+    "nombre_fifa": "Dallas Stadium",
+    "nombre_completo": "AT&T Stadium",
+    "ciudad": "Arlington",
+    "pais": "Estados Unidos",
+    "capacidad": 80000,
+    "foto_estadio": "/static/img/att.jpg",
+    "foto_ciudad": "/static/img/dallas.jpg"
+  },
+  {
+    "id": "KC",
+    "nombre_fifa": "Kansas City Stadium",
+    "nombre_completo": "Arrowhead Stadium",
+    "ciudad": "Kansas City",
+    "pais": "Estados Unidos",
+    "capacidad": 76416,
+    "foto_estadio": "/static/img/arrow-head.jpg",
+    "foto_ciudad": "/static/img/kansas-city.jpg"
+  },
+  {
+    "id": "MIA",
+    "nombre_fifa": "Miami Stadium",
+    "nombre_completo": "Hard Rock Stadium",
+    "ciudad": "Miami",
+    "pais": "Estados Unidos",
+    "capacidad": 64767,
+    "foto_estadio": "/static/img/hard-rock.jpg",
+    "foto_ciudad": "/static/img/miami.jpg"
+  },
+  {
+    "id": "ATL",
+    "nombre_fifa": "Atlanta Stadium",
+    "nombre_completo": "Mercedes-Benz Stadium",
+    "ciudad": "Atlanta",
+    "pais": "Estados Unidos",
+    "capacidad": 71000,
+    "foto_estadio": "/static/img/mercedes-benz.jpg",
+    "foto_ciudad": "/static/img/atlanta.jpg"
+  }
+]

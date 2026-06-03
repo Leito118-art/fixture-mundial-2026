@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <p class="eyebrow">Eliminación directa</p>
+  <h1>Playoff automático</h1>
+</section>
+
+<section class="bracket">
+  {% for stage, matches in rounds.items() %}
+  <div class="round">
+    <h2>{{ stage }}</h2>
+    {% for match in matches %}
+    <article class="knockout-card">
+      <span>{{ match.id }}</span>
+      <div class="ko-team">
+        {% if team_flag(match.local) %}<img src="{{ team_flag(match.local) }}" alt="">{% endif %}
+        <strong>{{ team_label(match.local) }}</strong>
+      </div>
+      <div class="ko-team">
+        {% if team_flag(match.visitante) %}<img src="{{ team_flag(match.visitante) }}" alt="">{% endif %}
+        <strong>{{ team_label(match.visitante) }}</strong>
+      </div>
+      <form class="score-form compact" data-match-id="{{ match.id }}">
+        <input type="number" min="0" name="goles_local" value="{{ '' if match.goles_local is none else match.goles_local }}">
+        <span>-</span>
+        <input type="number" min="0" name="goles_visitante" value="{{ '' if match.goles_visitante is none else match.goles_visitante }}">
+        <button type="submit">OK</button>
+        <small class="status"></small>
+      </form>
+    </article>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}
