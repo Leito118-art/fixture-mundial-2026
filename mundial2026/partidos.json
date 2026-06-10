@@ -8,8 +8,8 @@
     "local": "MEX",
     "visitante": "RSA",
     "estadio": "MEXCITY",
-    "goles_local": null,
-    "goles_visitante": null
+    "goles_local": 3,
+    "goles_visitante": 2
   },
   {
     "id": "M002",
